@@ -5069,6 +5069,205 @@
           }
         ]
       }
+    },
+    {
+      "id": "ryouiku-techou",
+      "slug": "ryouiku-techou",
+      "file": "2026-12-04-ryouiku-techou.html",
+      "title": "「療育手帳」とは？知的障がいのある方の手帳の区分（A・B1・B2）と、交付時に指定される次の判定時期――18歳以降に初めて申請するときの「発達期」の要件と、大阪市・大阪府での手続、親なきあとの備え",
+      "summary": "知的障がいのある方の療育手帳について、A（重度）・B1（中度）・B2（軽度）の区分、大阪市での申請先と判定機関（こども相談センター・“はーとふる”ぷらざ）、18歳以降に初めて申請するときの「発達期」の要件、交付時に指定される次の判定時期と再判定・転居の手続、大阪府（大阪市・堺市以外）の規則による判定と更新を、大阪市・大阪府の案内と規則に基づいて整理します。",
+      "category": {
+        "id": "life-support",
+        "label": "暮らしの支援"
+      },
+      "published_date": "2026-12-04",
+      "updated_date": "2026-12-04",
+      "verified_date": "2026-12-04",
+      "status": "release",
+      "sources": [
+        {
+          "id": "pref-annai",
+          "publisher": "大阪府",
+          "title": "療育手帳について",
+          "url": "https://www.pref.osaka.lg.jp/o090160/jiritsusodan/rtetyo/index.html",
+          "type": "primary",
+          "document_date": "2026-04-01",
+          "date_precision": "day",
+          "date_kind": "updated",
+          "checked_on": "2026-12-04",
+          "locator": "「療育手帳とは」（昭和48年に定められた制度、知的障害者更生相談所・児童相談所の判定、都道府県知事〈指定都市は市長〉が交付、A・B1・B2、次の判定年月と更新）",
+          "verification": "2026年12月4日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "osaka-techou",
+          "publisher": "大阪市",
+          "title": "療育手帳",
+          "url": "https://www.city.osaka.lg.jp/fukushi/page/0000645066.html",
+          "type": "primary",
+          "document_date": "2025-03-01",
+          "date_precision": "day",
+          "date_kind": "page-date",
+          "checked_on": "2026-12-04",
+          "locator": "冒頭（交付の目的）、申請窓口（区保健福祉センター福祉業務担当）、判定機関（18歳未満：こども相談センター、18歳以上：“はーとふる”ぷらざ）、障がいの程度（A・B1・B2）、新規申請（本人または保護者、マイナンバー確認書類）、再判定、再交付・変更、居住地の変更、返還",
+          "verification": "2026年12月4日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "osaka-heartful",
+          "publisher": "大阪市",
+          "title": "知的障がい相談・判定（“はーとふる”ぷらざ）",
+          "url": "https://www.city.osaka.lg.jp/fukushi/page/0000646706.html",
+          "type": "primary",
+          "document_date": "2026-03-30",
+          "date_precision": "day",
+          "date_kind": "page-date",
+          "checked_on": "2026-12-04",
+          "locator": "冒頭（知的障害者福祉法第12条の知的障害者更生相談所の業務）、療育手帳（大阪市療育手帳交付要綱、交付の対象となる方、18歳以降の新規申請は発達期にあらわれていることが要件の一つ、総合的判断、非該当の場合、発達期以降の発症は精神障害者保健福祉手帳の対象となる場合）、相談日・判定の受付（予約制、区保健福祉センター保健福祉課、費用無料）",
+          "verification": "2026年12月4日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "pref-kisoku",
+          "publisher": "大阪府",
+          "title": "大阪府療育手帳に関する規則（平成12年大阪府規則第42号）",
+          "url": "https://www.pref.osaka.lg.jp/houbun/reiki/reiki_honbun/k201RG00000457.html",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "current-rule",
+          "checked_on": "2026-12-04",
+          "locator": "第2条第1項（府の区域〈大阪市・堺市を除く〉、判定機関）、第6条第1項・第2項（判定、次に判定を行うべき年月、A・B1・B2・非該当）、第8条第1項・第3項（更新を受けることができる場合、更新手続中の記載）",
+          "verification": "2026年12月4日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "claim-c1",
+          "statement": "大阪府の案内：療育手帳は昭和48年に定められた制度で、知的障害者更生相談所・児童相談所の判定にもとづき知事（指定都市は市長）が交付し、次の判定年月に更新する。",
+          "source_ids": [
+            "pref-annai"
+          ]
+        },
+        {
+          "id": "claim-c2",
+          "statement": "大阪市：障がいの程度はA（重度）・B1（中度）・B2（軽度）。",
+          "source_ids": [
+            "osaka-techou"
+          ]
+        },
+        {
+          "id": "claim-c3",
+          "statement": "大阪市：申請窓口は区保健福祉センター福祉業務担当、判定機関は18歳未満がこども相談センター・18歳以上が“はーとふる”ぷらざ、新規申請は本人または保護者、マイナンバー確認書類。",
+          "source_ids": [
+            "osaka-techou"
+          ]
+        },
+        {
+          "id": "claim-c4",
+          "statement": "“はーとふる”ぷらざは知的障害者福祉法第12条の知的障害者更生相談所の業務を行い、大阪市療育手帳交付要綱に基づく交付の判定を行う。予約制で費用は無料。",
+          "source_ids": [
+            "osaka-heartful"
+          ]
+        },
+        {
+          "id": "claim-c5",
+          "statement": "大阪市：発達期（18歳未満）にあらわれた知的機能の障がいが対象で、18歳以降の新規申請は発達期にあらわれていることが要件の一つ。",
+          "source_ids": [
+            "osaka-heartful"
+          ]
+        },
+        {
+          "id": "claim-c6",
+          "statement": "判定は医学的・心理学的・社会診断所見から総合的に判断し、非該当の場合がある。発達期以降の発症は精神障害者保健福祉手帳の対象となる場合がある。",
+          "source_ids": [
+            "osaka-heartful"
+          ]
+        },
+        {
+          "id": "claim-c7",
+          "statement": "大阪市：交付時に次回の判定時期が指定され、再判定は18歳未満がこども相談センター・18歳以上が区保健福祉センター。再交付・変更は区へ届出。",
+          "source_ids": [
+            "osaka-techou"
+          ]
+        },
+        {
+          "id": "claim-c8",
+          "statement": "大阪市：居住地変更・死亡・非該当・不要の場合の届出先。",
+          "source_ids": [
+            "osaka-techou"
+          ]
+        },
+        {
+          "id": "claim-c9",
+          "statement": "大阪府療育手帳に関する規則：府の区域（大阪市・堺市を除く）、判定機関、判定結果A・B1・B2・非該当、次に判定を行うべき年月。",
+          "source_ids": [
+            "pref-kisoku"
+          ]
+        },
+        {
+          "id": "claim-c10",
+          "statement": "大阪府療育手帳に関する規則：判定年月の到来または障害の程度の変更で更新を受けられ、更新申請時は手帳に更新手続中と記載して返還。",
+          "source_ids": [
+            "pref-kisoku"
+          ]
+        }
+      ],
+      "editorial_proposals": "18歳以降の申請に関する注記（成育の様子が分かる資料を残しておくこと、どの資料が使われるかは判定機関の判断）は「行政書士の解説」ラベルで、「親なきあとの備えとして考えたいこと」は「ここからは制度の説明ではなく、…当事務所からのおすすめです」の前置きで、制度の説明と区別して本文に明記。相談欄は区の保健福祉センターでの申請・判定機関の判定と、行政書士が扱える文案作成を区別した案内。",
+      "review": {
+        "reviewed_on": "2026-12-04",
+        "reviewer": "（作成中）",
+        "article_sha256": "ab0f5f3d696ec11dbbb13f189794fd0f44f25409c025f6c402c3e38b7c7be07c",
+        "gates": [
+          {
+            "id": 1,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 2,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 3,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 4,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 5,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 6,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 7,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 8,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 9,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 10,
+            "result": "pass",
+            "evidence": "作成中"
+          }
+        ]
+      }
     }
   ]
 }
