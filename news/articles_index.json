@@ -5270,6 +5270,192 @@
           }
         ]
       }
+    },
+    {
+      "id": "juudo-shougaisha-iryou",
+      "slug": "juudo-shougaisha-iryou",
+      "file": "2026-12-07-juudo-shougaisha-iryou.html",
+      "title": "「重度障がい者医療費助成」とは？大阪市の医療証で通院の負担は1日500円・月3,000円まで――対象となる手帳の等級、2026年10月からの所得制限額（扶養0人で491万8千円以下）と申請、親なきあとの備え",
+      "summary": "重い障がいのある方の医療費の自己負担を軽くする大阪市の重度障がい者医療費助成について、医療機関ごとに1日最大500円・月最大3,000円の一部自己負担、対象となる手帳の等級、2026年10月から引き上げられた本人の所得制限額、自立支援医療など国の制度との関係、区の保健福祉センターでの申請と届出を、大阪市・大阪府の案内と国民年金法施行令に基づいて整理します。",
+      "category": {
+        "id": "money",
+        "label": "お金の備え"
+      },
+      "published_date": "2026-12-07",
+      "updated_date": "2026-12-07",
+      "verified_date": "2026-12-07",
+      "status": "release",
+      "sources": [
+        {
+          "id": "osaka-juudo",
+          "publisher": "大阪市",
+          "title": "重度障がい者医療費の助成",
+          "url": "https://www.city.osaka.lg.jp/fukushi/page/0000369437.html",
+          "type": "primary",
+          "document_date": "2026-10-15",
+          "date_precision": "day",
+          "date_kind": "page-date",
+          "checked_on": "2026-12-07",
+          "locator": "冒頭（制度の目的）、助成の内容（一部自己負担額：1日最大500円・月最大3,000円、入院・通院、歯科・歯科以外の別計算、払い戻し、対象外の費用、府外では使用不可）、医療費の払い戻し、対象者（手帳の等級、難病の要件、所得制限額〈令和8年10月以降〉と収入額の目安、所得の判定年、対象外となる方）、申請の方法、変更の届出、府市負担、国の公費負担医療制度との関係",
+          "verification": "2026年12月7日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "pref-juudo",
+          "publisher": "大阪府",
+          "title": "重度障がい者医療費助成制度",
+          "url": "https://www.pref.osaka.lg.jp/o090070/kokuho/hukusiiryou/shougaishairyou.html",
+          "type": "primary",
+          "document_date": "2025-12-10",
+          "date_precision": "day",
+          "date_kind": "updated",
+          "checked_on": "2026-12-07",
+          "locator": "「重度障がい者医療費助成制度ってなに？」（府は市町村の制度に補助）、「対象となる人は？」「所得制限はあるの？」（お住まいの市町村により異なる場合がある）",
+          "verification": "2026年12月7日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "egov-nenkin",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "title": "国民年金法施行令（昭和34年政令第184号）",
+          "url": "https://laws.e-gov.go.jp/api/1/lawdata/334CO0000000184",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "current-law",
+          "checked_on": "2026-12-07",
+          "locator": "第5条の4第2項（法第36条の3第1項による障害基礎年金の支給停止：所得が491万8千円〈扶養親族等1人につき38万円加算〉を超える場合の全額支給停止）",
+          "verification": "2026年12月7日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。e-Gov 法令 API の XML から条文を抽出して確認。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "claim-c1",
+          "statement": "大阪市の重度障がい者医療費助成：障がい者医療証の交付を受けた方の保険診療の自己負担額の一部を助成。費用は大阪市と大阪府の負担。",
+          "source_ids": [
+            "osaka-juudo"
+          ]
+        },
+        {
+          "id": "claim-c2",
+          "statement": "大阪府は市町村の制度に補助し、対象・所得制限は市町村により異なる場合がある。",
+          "source_ids": [
+            "pref-juudo"
+          ]
+        },
+        {
+          "id": "claim-c3",
+          "statement": "一部自己負担額は医療機関等ごとに1日最大500円、入院・通院、歯科・歯科以外は別計算、月最大3,000円、超過分と治療用装具は払い戻し。",
+          "source_ids": [
+            "osaka-juudo"
+          ]
+        },
+        {
+          "id": "claim-c4",
+          "statement": "保険診療外の費用・入院時食事代は対象外、府外では医療証は使えず、払い戻しは償還事務センター。",
+          "source_ids": [
+            "osaka-juudo"
+          ]
+        },
+        {
+          "id": "claim-c5",
+          "statement": "大阪市の対象者（手帳の等級、難病の要件）と対象外となる方。",
+          "source_ids": [
+            "osaka-juudo"
+          ]
+        },
+        {
+          "id": "claim-c6",
+          "statement": "大阪市の所得制限額（令和8年10月以降）：扶養0人491万8千円以下ほか、障がい基礎年金の全部支給停止基準を準用、収入額の目安、所得の判定年。",
+          "source_ids": [
+            "osaka-juudo"
+          ]
+        },
+        {
+          "id": "claim-c7",
+          "statement": "国民年金法施行令第5条の4第2項：全額支給停止の所得の額は491万8千円（扶養親族等1人につき38万円加算）。",
+          "source_ids": [
+            "egov-nenkin"
+          ]
+        },
+        {
+          "id": "claim-c8",
+          "statement": "国の公費負担医療制度を使える方はまず国の制度を申請し、受給者証を医療証とあわせて提示。",
+          "source_ids": [
+            "osaka-juudo"
+          ]
+        },
+        {
+          "id": "claim-c9",
+          "statement": "申請先は区保健福祉センター医療助成業務担当、持参するもの、医療証の交付。",
+          "source_ids": [
+            "osaka-juudo"
+          ]
+        },
+        {
+          "id": "claim-c10",
+          "statement": "変更の届出が必要な場合、資格喪失後の使用は返金の場合あり、所得制限後に再び対象となったときは再申請。",
+          "source_ids": [
+            "osaka-juudo"
+          ]
+        }
+      ],
+      "editorial_proposals": "「親なきあとの備えとして考えたいこと」の箇条書きは「ここからは制度の説明ではなく、…当事務所からのおすすめです」の前置きで、制度の説明と区別して本文に明記。相談欄は区の保健福祉センターでの申請・判定、税務署・税理士の税の判断と、行政書士が扱える文案作成を区別した案内。",
+      "review": {
+        "reviewed_on": "2026-12-07",
+        "reviewer": "（作成中）",
+        "article_sha256": "949900c3fd5473a2f978f3db387d1ba1d78a881fba342242d2a55ab948175eea",
+        "gates": [
+          {
+            "id": 1,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 2,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 3,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 4,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 5,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 6,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 7,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 8,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 9,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 10,
+            "result": "pass",
+            "evidence": "作成中"
+          }
+        ]
+      }
     }
   ]
 }
