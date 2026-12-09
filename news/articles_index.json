@@ -5456,6 +5456,343 @@
           }
         ]
       }
+    },
+    {
+      "id": "shougaisha-koujo",
+      "slug": "shougaisha-koujo",
+      "file": "2026-12-09-shougaisha-koujo.html",
+      "title": "「障害者控除」とは？年末調整・確定申告で所得から差し引かれる額（障害者27万円・特別障害者40万円・同居特別障害者75万円）と手帳の等級――2026年12月1日施行の改正で扶養親族の所得要件は62万円以下に、親なきあとまで続く税の手続",
+      "summary": "障がいのあるお子さんを扶養する親が受けられる所得税の障害者控除について、控除額（27万円・40万円・同居特別障害者75万円）、手帳の等級と特別障害者の関係、2026年12月1日施行の改正による扶養親族の所得要件（62万円以下）と年末調整の手続、12月31日の現況での判定、大阪市の住民税の障がい者控除と非課税を、国税庁の案内・所得税法と大阪市の案内に基づいて整理します。",
+      "category": {
+        "id": "money",
+        "label": "お金の備え"
+      },
+      "published_date": "2026-12-09",
+      "updated_date": "2026-12-09",
+      "verified_date": "2026-12-09",
+      "status": "release",
+      "sources": [
+        {
+          "id": "egov-shotoku",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "title": "所得税法（昭和40年法律第33号）",
+          "url": "https://laws.e-gov.go.jp/api/1/lawdata/340AC0000000033",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "current-law",
+          "checked_on": "2026-12-09",
+          "locator": "第2条第1項第28号（障害者）・第29号（特別障害者）・第34号（扶養親族：合計所得金額62万円以下）、第79条（障害者控除：27万円・40万円・同居特別障害者75万円）、第85条第2項（12月31日の現況で判定）・第6項（2人以上の扶養親族に該当する者はいずれか1人の扶養親族とみなす）",
+          "verification": "2026年12月9日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。e-Gov 法令 API の XML から条文を抽出して確認。"
+        },
+        {
+          "id": "nta-1160",
+          "publisher": "国税庁",
+          "title": "No.1160 障害者控除",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1160.htm",
+          "type": "primary",
+          "document_date": "2026-04-01",
+          "date_precision": "day",
+          "date_kind": "as-of-law",
+          "checked_on": "2026-12-09",
+          "locator": "概要（障害者控除の金額の表、同居特別障害者の定義、16歳未満の扶養親族にも適用）、障害者控除の対象となる人の範囲（1）〜（8）",
+          "verification": "2026年12月9日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "egov-shotoku-rei",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "title": "所得税法施行令（昭和40年政令第96号）",
+          "url": "https://laws.e-gov.go.jp/api/1/lawdata/340CO0000000096",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "current-law",
+          "checked_on": "2026-12-09",
+          "locator": "第10条第1項（障害者の範囲）・第2項（特別障害者の範囲）",
+          "verification": "2026年12月9日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。e-Gov 法令 API の XML から条文を抽出して確認。"
+        },
+        {
+          "id": "nta-1160-qa",
+          "publisher": "国税庁",
+          "title": "No.1160 障害者控除（Q&A）",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1160_qa.htm",
+          "type": "primary",
+          "document_date": "2026-04-01",
+          "date_precision": "day",
+          "date_kind": "as-of-law",
+          "checked_on": "2026-12-09",
+          "locator": "Q1（障害の程度が7級相当の障害者控除）、Q2（療育手帳による障害者の判定：A表示は特別障害者）",
+          "verification": "2026年12月9日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "osaka-koujo",
+          "publisher": "大阪市",
+          "title": "所得控除額の計算",
+          "url": "https://www.city.osaka.lg.jp/zaisei/page/0000370588.html",
+          "type": "primary",
+          "document_date": "2026-11-11",
+          "date_precision": "day",
+          "date_kind": "page-date",
+          "checked_on": "2026-12-09",
+          "locator": "「5 障がい者控除」（前年12月31日現在で判定、必要書類、特別障がい者30万円・同居53万円、その他の障がい者26万円、該当する手帳の等級の例）、お問い合わせ先（1月1日にお住まいの区を担当する市税事務所）",
+          "verification": "2026年12月9日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "nta-r8qa",
+          "publisher": "国税庁",
+          "title": "令和8年度税制改正（所得税の基礎控除の引上げ等関係）Q&A",
+          "url": "https://www.nta.go.jp/users/gensen/2026kiso/pdf/0026005-024.pdf",
+          "type": "primary",
+          "document_date": "2026-05",
+          "date_precision": "month",
+          "date_kind": "published",
+          "checked_on": "2026-12-09",
+          "locator": "Q1-1（2026年12月1日施行・2026年分以後に適用、年末調整・公的年金等受給者の確定申告）、Q1-3（最後の給与が11月30日以前の場合）、Q2-1（扶養控除等申告書の提出と「令和８年12月１日 改正」の記載）、Q2-3（給与所得控除の最低保障額65万円→74万円）",
+          "verification": "2026年12月9日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "nta-1180",
+          "publisher": "国税庁",
+          "title": "No.1180 扶養控除",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm",
+          "type": "primary",
+          "document_date": "2026-04-01",
+          "date_precision": "day",
+          "date_kind": "as-of-law",
+          "checked_on": "2026-12-09",
+          "locator": "扶養親族に該当する人の範囲（3）（合計所得金額58万円以下、注：令和8年12月1日施行・令和8年分から62万円以下）",
+          "verification": "2026年12月9日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "nta-1180-qa",
+          "publisher": "国税庁",
+          "title": "No.1180 扶養控除（Q&A）",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180_qa.htm",
+          "type": "primary",
+          "document_date": "2026-04-01",
+          "date_precision": "day",
+          "date_kind": "as-of-law",
+          "checked_on": "2026-12-09",
+          "locator": "Q5（兄弟で扶養している場合：だれか1人だけが対象）、Q6（非課税所得は合計所得金額に含まれない）",
+          "verification": "2026年12月9日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "nta-1186",
+          "publisher": "国税庁",
+          "title": "No.1186 身体障害者手帳等の交付を申請中である場合の障害者控除の適用について",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1186.htm",
+          "type": "primary",
+          "document_date": "2026-04-01",
+          "date_precision": "day",
+          "date_kind": "as-of-law",
+          "checked_on": "2026-12-09",
+          "locator": "概要（要件（1）申請中または医師の診断書、（2）12月31日等の現況で手帳の交付を受けられる程度の障害）",
+          "verification": "2026年12月9日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "nta-shitsugi31",
+          "publisher": "国税庁",
+          "title": "質疑応答事例（所得税）「障害者控除の適用を受けることのできる年分」",
+          "url": "https://www.nta.go.jp/law/shitsugi/shotoku/05/31.htm",
+          "type": "primary",
+          "document_date": "2026-08-01",
+          "date_precision": "day",
+          "date_kind": "as-of-law",
+          "checked_on": "2026-12-09",
+          "locator": "照会要旨・回答要旨（遡及して適用することはできない）",
+          "verification": "2026年12月9日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "osaka-hikazei",
+          "publisher": "大阪市",
+          "title": "市民税・府民税・森林環境税が課税されない方",
+          "url": "https://www.city.osaka.lg.jp/zaisei/page/0000384084.html",
+          "type": "primary",
+          "document_date": "2026-11-27",
+          "date_precision": "day",
+          "date_kind": "page-date",
+          "checked_on": "2026-12-09",
+          "locator": "均等割・所得割・森林環境税が課税されない方（障がい者で前年の合計所得金額135万円以下、令和9・10年度課税の給与所得者は年収209万円以下）、お問い合わせ先",
+          "verification": "2026年12月9日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "claim-c1",
+          "statement": "所得税法第79条：本人・同一生計配偶者・扶養親族が障害者の場合の障害者控除（27万円・特別障害者40万円・同居特別障害者75万円）と同居特別障害者の定義。",
+          "source_ids": [
+            "egov-shotoku"
+          ]
+        },
+        {
+          "id": "claim-c2",
+          "statement": "障害者控除は扶養控除の適用がない16歳未満の扶養親族にも適用される（国税庁）。",
+          "source_ids": [
+            "nta-1160"
+          ]
+        },
+        {
+          "id": "claim-c3",
+          "statement": "所得税法施行令第10条：障害者・特別障害者の範囲（身体手帳1・2級、重度の知的障害者、精神手帳1級、事理弁識能力を欠く常況、常に就床・複雑な介護）。",
+          "source_ids": [
+            "nta-1160",
+            "egov-shotoku-rei"
+          ]
+        },
+        {
+          "id": "claim-c4",
+          "statement": "療育手帳の交付を受けている人は障害者、重度Aは特別障害者（国税庁Q2）。大阪市の住民税案内でも療育手帳A（重度）は特別障がい者、Bはその他の障がい者の例。",
+          "source_ids": [
+            "nta-1160-qa",
+            "osaka-koujo"
+          ]
+        },
+        {
+          "id": "claim-c5",
+          "statement": "身体障害者手帳の交付を受けていない場合は、65歳以上で市町村長等の認定を受けていなければ障害者控除を受けられない（国税庁Q1、7級相当の例）。",
+          "source_ids": [
+            "nta-1160-qa"
+          ]
+        },
+        {
+          "id": "claim-c6",
+          "statement": "所得税法第2条第1項第34号：扶養親族は合計所得金額62万円以下。",
+          "source_ids": [
+            "egov-shotoku"
+          ]
+        },
+        {
+          "id": "claim-c7",
+          "statement": "令和8年度税制改正：基礎控除引上げ・給与所得控除最低保障額65万→74万・扶養親族等の所得要件改正は2026年12月1日施行・2026年分以後適用。国税庁の扶養控除の案内：58万円以下（令和2〜6年分は48万円以下）、2026年12月1日施行・2026年分から62万円以下。",
+          "source_ids": [
+            "nta-r8qa",
+            "nta-1180"
+          ]
+        },
+        {
+          "id": "claim-c8",
+          "statement": "2026年12月の年末調整で改正後の控除等が適用。新たに対象となる扶養親族等は扶養控除等申告書に「令和８年12月１日 改正」などと記載して提出。年末調整までの提出で対応可。",
+          "source_ids": [
+            "nta-r8qa"
+          ]
+        },
+        {
+          "id": "claim-c9",
+          "statement": "公的年金等の受給者が新たに要件を満たす親族の扶養控除等を受けるには原則確定申告。最後の給与が11月30日以前なら改正後の控除等は年末調整で適用されず確定申告等が必要。",
+          "source_ids": [
+            "nta-r8qa"
+          ]
+        },
+        {
+          "id": "claim-c10",
+          "statement": "扶養親族の判定の合計所得金額に非課税所得は含まれない（国税庁Q6、例：遺族厚生年金・遺族基礎年金）。お子さんの収入がある場合の判定は税務署・税理士へ。",
+          "source_ids": [
+            "nta-1180-qa"
+          ]
+        },
+        {
+          "id": "claim-c11",
+          "statement": "同じ人を2人以上の納税者が重複して扶養親族にできない（国税庁Q5、所得税法第85条第6項）。",
+          "source_ids": [
+            "egov-shotoku",
+            "nta-1180-qa"
+          ]
+        },
+        {
+          "id": "claim-c12",
+          "statement": "所得税法第85条第2項：同一生計配偶者・扶養親族の障害者区分は12月31日の現況で判定。",
+          "source_ids": [
+            "egov-shotoku"
+          ]
+        },
+        {
+          "id": "claim-c13",
+          "statement": "身体障害者手帳の申請中でも、申請中または診断書の保有と、12月31日等の現況で手帳を受けられる程度の障害の両方にあてはまれば障害者控除を適用できる（国税庁No.1186）。",
+          "source_ids": [
+            "nta-1186"
+          ]
+        },
+        {
+          "id": "claim-c14",
+          "statement": "前年以前の年分に遡及して障害者控除を適用することはできない（国税庁質疑応答事例）。",
+          "source_ids": [
+            "nta-shitsugi31"
+          ]
+        },
+        {
+          "id": "claim-c15",
+          "statement": "大阪市の住民税の障がい者控除：前年12月31日現在で判定、必要書類、特別障がい者30万円（同居53万円）、その他26万円と手帳の等級の例。",
+          "source_ids": [
+            "osaka-koujo"
+          ]
+        },
+        {
+          "id": "claim-c16",
+          "statement": "大阪市：障がい者で前年の合計所得金額135万円以下は住民税非課税（令和9・10年度課税の給与所得者は年収209万円以下）。問い合わせ先は区を担当する市税事務所。",
+          "source_ids": [
+            "osaka-koujo",
+            "osaka-hikazei"
+          ]
+        }
+      ],
+      "editorial_proposals": "「親なきあとの備えとして考えたいこと」の箇条書きは「ここからは制度の説明ではなく、…当事務所からのおすすめです」の前置きで制度の説明と区別し、事務所の解説は「行政書士の解説」ラベルの枠に置いた。税の個別の適用判断は税務署・税理士へつなぎ、行政書士が税の区分を判断したように読める注記は書いていない。",
+      "review": {
+        "reviewed_on": "2026-12-09",
+        "reviewer": "Claude（AI、スケジュール実行による作成・自己審査）＋Python整合性検証（render・validate・テスト、TZ=Asia/Tokyo）。人間の監修や公開承認を意味しない。 2026-12-09（日本時間）：接続確認は厚労省 301・大阪市 408→5分後の再試行で200・e-Gov 200 で合格。出典11件（所得税法・所得税法施行令〈e-Gov 法令 API〉、国税庁タックスアンサー No.1160・1160 Q&A・1180・1180 Q&A・1186、質疑応答事例「障害者控除の適用を受けることのできる年分」、令和8年度税制改正（所得税の基礎控除の引上げ等関係）Q&A〈2026年5月、PDF〉、大阪市「所得控除額の計算」〈2026年11月11日表示〉、大阪市「市民税・府民税・森林環境税が課税されない方」〈2026年11月27日表示〉）を curl で取得し、原文を直接確認した（Shift_JIS のページは復号、PDF は pdftotext。WebFetch は使っていない）。 law-verifier：3回に分けて curl 取得の原文テキストで全主張 confirmed（outdated・unverified 0件）。推奨（第85条第6項の「政令で定めるところにより」、扶養親族の所得要件は国税庁の案内の書き方どおり〈58万円以下・令和2〜6年分48万円以下、2026年分から62万円以下〉、申告書の提出期限〈原則12月1日以後最初の給与支払日の前日まで〉、市税事務所は「お問い合わせ先」）を反映。 logic-checker：READY・blocking 0件。major 1件（国税庁Q6と国民年金法第25条を並べ、障害基礎年金の扱いを示唆する書き方）は、国民年金法の出典と記述を外し、Q6が例示する遺族年金を原文どおり書いたうえでお子さんの収入の判定は税務署・税理士へつなぐ形に修正。minor（重複扶養の書き方、リードの適用範囲、身体障害者手帳の申請中に限定した見出し、おすすめ節の断定）を反映。",
+        "article_sha256": "c7cd880ffab5b0e81860d3fc647d3d91fa407140e947859d5c92c96823c7588e",
+        "gates": [
+          {
+            "id": 1,
+            "result": "pass",
+            "evidence": "2026年12月9日、出典11件を curl で取得し、国税庁・大阪市のページは HTML 本文（Shift_JIS は復号）、改正Q&Aは PDF を pdftotext、法令は e-Gov 法令 API で原文を直接確認（要約経由ではない）。"
+          },
+          {
+            "id": 2,
+            "result": "pass",
+            "evidence": "出典は国税庁・大阪市・法令（e-Gov）の一次資料のみ。"
+          },
+          {
+            "id": 3,
+            "result": "pass",
+            "evidence": "16件の主張それぞれに資料と参照箇所を記録し、本文の段落内で出典へリンク。出典番号は本文の初出順に自動で振った。law-verifier で全件 confirmed。"
+          },
+          {
+            "id": 4,
+            "result": "pass",
+            "evidence": "確認できた事実のみを記載。障害年金が合計所得金額に含まれるかどうかの当てはめは書かず、国税庁Q6の原文の例示どおりに書いて税務署・税理士へつないだ。validate_news.py の禁止表現チェックで0件。おすすめは前置きと「行政書士の解説」ラベルで区別。"
+          },
+          {
+            "id": 5,
+            "result": "pass",
+            "evidence": "保証・断定の表現を用いない。控除は「受けられる場合があります」と記載。"
+          },
+          {
+            "id": 6,
+            "result": "pass",
+            "evidence": "確認日は2026年12月9日。改正は2026年12月1日施行・2026年分以後適用と区別し、各資料の現在法令等の日付・表示日を記録。"
+          },
+          {
+            "id": 7,
+            "result": "pass",
+            "evidence": "住民税の額と非課税は大阪市の案内と明記。年末調整で改正後の控除等が適用されない場合（最後の給与が11月30日以前）と公的年金等受給者の確定申告を記載。"
+          },
+          {
+            "id": 8,
+            "result": "pass",
+            "evidence": "税の個別の適用判断は税務署・税理士、年末調整は勤務先、住民税は市税事務所と明記。当事務所は文案作成とおつなぎに限定。"
+          },
+          {
+            "id": 9,
+            "result": "pass",
+            "evidence": "目次付きで、控除のしくみ→対象と手帳の等級（カード）→2026年改正と手続→判定時期→住民税（カード）→備え、の順。パソコン幅・500px幅で表示を確認。"
+          },
+          {
+            "id": 10,
+            "result": "pass",
+            "evidence": "障害者控除を主題とする既存記事はない（特定贈与信託の記事は相続税の障害者控除が中心）。療育手帳・精神手帳・特定贈与信託の記事へリンク。"
+          }
+        ]
+      }
     }
   ]
 }
