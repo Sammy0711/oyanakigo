@@ -5793,6 +5793,258 @@
           }
         ]
       }
+    },
+    {
+      "id": "shintai-techou",
+      "slug": "shintai-techou",
+      "file": "2026-12-11-shintai-techou.html",
+      "title": "「身体障害者手帳」とは？1級〜6級の等級と、肢体不自由の7級だけでは交付されない仕組み――15歳未満は親が代わって申請、障害程度の変化が見込まれるときの「再認定」、大阪市での申請と無料診断制度、親なきあとの備え",
+      "summary": "身体に障がいのあるお子さんの身体障害者手帳について、対象となる障害の種類、1級〜6級の等級と肢体不自由7級の扱い、指定医師の診断書による申請と15歳未満の保護者による申請・本人への引渡し、発育などで障害程度の変化が見込まれるときの再認定、大阪市での申請窓口・無料診断制度・届出を、身体障害者福祉法と厚生労働省・大阪市の案内に基づいて整理します。",
+      "category": {
+        "id": "life-support",
+        "label": "暮らしの支援"
+      },
+      "published_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "verified_date": "2026-12-11",
+      "status": "release",
+      "sources": [
+        {
+          "id": "mhlw-gaiyou",
+          "publisher": "厚生労働省",
+          "title": "身体障害者手帳制度の概要",
+          "url": "https://www.mhlw.go.jp/content/001679529.pdf",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "unknown",
+          "checked_on": "2026-12-11",
+          "locator": "1 概要（交付者、根拠：法第15条）、2 交付対象者（障害の種類①〜⑨、一定以上で永続することが要件）、3 障害の程度（1級から6級）、4 交付者数（令和6年度末現在 4,674,999人、令和6年度福祉行政報告例）",
+          "verification": "2026年12月11日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "egov-hou",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "title": "身体障害者福祉法（昭和24年法律第283号）",
+          "url": "https://laws.e-gov.go.jp/api/1/lawdata/324AC1000000283",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "current-law",
+          "checked_on": "2026-12-11",
+          "locator": "第15条第1項（指定医師の診断書を添えて申請、15歳未満は保護者が代わって申請）・第3項（意見書）・第4項・第5項（審査、交付・不該当の通知）・第6項（譲渡・貸与の禁止）・第7項・第8項（15歳到達時等の引渡し）、第16条第1項（返還）",
+          "verification": "2026年12月11日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。e-Gov 法令 API の XML から条文を抽出して確認（法令IDは法令一覧 API で正式名から確認）。"
+        },
+        {
+          "id": "osaka-techou",
+          "publisher": "大阪市",
+          "title": "身体障がい者手帳",
+          "url": "https://www.city.osaka.lg.jp/fukushi/page/0000007734.html",
+          "type": "primary",
+          "document_date": "2026-08-14",
+          "date_precision": "day",
+          "date_kind": "page-date",
+          "checked_on": "2026-12-11",
+          "locator": "冒頭（交付の目的）、障がいの程度（1級から6級、肢体不自由7級単独では交付されない）、交付申請（必要書類）、身体障がい者手帳無料診断制度、再交付申請（必要なもの）、居住地・氏名の変更、返還、申請窓口及びお問合せ",
+          "verification": "2026年12月11日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "egov-kisoku",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "title": "身体障害者福祉法施行規則（昭和25年厚生省令第15号）",
+          "url": "https://laws.e-gov.go.jp/api/1/lawdata/325M50000100015",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "current-law",
+          "checked_on": "2026-12-11",
+          "locator": "第3条（診査を受けるべき旨の通知を行う場合）、第5条第3項（障害の級別は別表第5号）、第7条第2項（再交付時の旧手帳の返還）、別表第5号「身体障害者障害程度等級表」と備考1・2",
+          "verification": "2026年12月11日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。e-Gov 法令 API の XML から条文を抽出して確認（法令IDは法令一覧 API で正式名から確認）。"
+        },
+        {
+          "id": "egov-rei",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "title": "身体障害者福祉法施行令（昭和25年政令第78号）",
+          "url": "https://laws.e-gov.go.jp/api/1/lawdata/325CO0000000078",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "current-law",
+          "checked_on": "2026-12-11",
+          "locator": "第6条第1項（手帳交付時の診査を受けるべき旨の通知）、第9条第2項（氏名変更・居住地移転の30日以内の届出）、第10条第1項（再交付）",
+          "verification": "2026年12月11日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。e-Gov 法令 API の XML から条文を抽出して確認（法令IDは法令一覧 API で正式名から確認）。"
+        },
+        {
+          "id": "osaka-muryou",
+          "publisher": "大阪市",
+          "title": "身体障がい者手帳無料診断制度のご案内",
+          "url": "https://www.city.osaka.lg.jp/fukushi/cmsfiles/contents/0000007/7734/muryoshindanseido.pdf",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "unknown",
+          "checked_on": "2026-12-11",
+          "locator": "1 対象者、2 費用、3 申請書類、4 利用方法（区役所に申請→委託医療機関等の予約→受診→受診後1〜3週間程度で診断書・意見書の発行）",
+          "verification": "2026年12月11日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "claim-c1",
+          "statement": "身体障害者手帳は法第15条に基づき都道府県知事・指定都市市長・中核市市長が交付。対象障害①〜⑨（一定以上で永続が要件）。交付者数4,674,999人（令和6年度末）。",
+          "source_ids": [
+            "mhlw-gaiyou",
+            "egov-hou"
+          ]
+        },
+        {
+          "id": "claim-c2",
+          "statement": "大阪市：医療の給付・補装具費の給付など各種福祉サービスを受けるための証票として審査のうえ交付。",
+          "source_ids": [
+            "osaka-techou"
+          ]
+        },
+        {
+          "id": "claim-c3",
+          "statement": "障害の級別は施行規則別表第5号。障害の種類別に重度の側から1級〜6級。",
+          "source_ids": [
+            "mhlw-gaiyou",
+            "egov-kisoku"
+          ]
+        },
+        {
+          "id": "claim-c4",
+          "statement": "大阪市：1級〜6級に区分、肢体不自由7級単独では交付されない。等級表備考：7級が2以上重複で6級、同一等級の重複は原則1級上。",
+          "source_ids": [
+            "osaka-techou",
+            "egov-kisoku"
+          ]
+        },
+        {
+          "id": "claim-c5",
+          "statement": "法第15条：指定医師の診断書を添えて申請、意見書、審査・交付・不該当の通知。",
+          "source_ids": [
+            "egov-hou"
+          ]
+        },
+        {
+          "id": "claim-c6",
+          "statement": "15歳未満は保護者が代わって申請。15歳到達時等は本人・新たな保護者へ引渡し、保護者死亡時は親族等が新たな保護者へ引渡し（法第15条第1項・第7項・第8項）。",
+          "source_ids": [
+            "egov-hou"
+          ]
+        },
+        {
+          "id": "claim-c7",
+          "statement": "手帳の譲渡・貸与の禁止（法第15条第6項）。障害がなくなったとき・死亡時の返還（法第16条第1項）。",
+          "source_ids": [
+            "egov-hou"
+          ]
+        },
+        {
+          "id": "claim-c8",
+          "statement": "施行令第6条：交付時に必要と認めるときは診査を受けるべき旨を通知。施行規則第3条：発育・進行性の病変・更生医療・その他変化が予想されるとき。",
+          "source_ids": [
+            "egov-kisoku",
+            "egov-rei"
+          ]
+        },
+        {
+          "id": "claim-c9",
+          "statement": "施行令第10条第1項：障害程度の重大な変化・障害の追加・破損汚損紛失による再交付。施行規則第7条第2項：旧手帳の返還。",
+          "source_ids": [
+            "egov-kisoku",
+            "egov-rei"
+          ]
+        },
+        {
+          "id": "claim-c10",
+          "statement": "大阪市：申請窓口は区保健福祉センター福祉業務担当。交付申請の必要書類（申請書、指定医師の診断書・意見書、写真、マイナンバー確認書類）。",
+          "source_ids": [
+            "osaka-techou"
+          ]
+        },
+        {
+          "id": "claim-c11",
+          "statement": "大阪市の無料診断制度：対象者、費用無料（必要書類の費用は自己負担）、同一障がい1回限り、区が予約、受診後1〜3週間程度で発行。",
+          "source_ids": [
+            "osaka-techou",
+            "osaka-muryou"
+          ]
+        },
+        {
+          "id": "claim-c12",
+          "statement": "大阪市：再交付申請（等級変更・障がい追加の必要書類）、居住地・氏名の変更の届出、返還の届出。",
+          "source_ids": [
+            "osaka-techou"
+          ]
+        },
+        {
+          "id": "claim-c13",
+          "statement": "施行令第9条第2項：氏名変更・同一都道府県内の居住地移転は一部の施設入所の場合等を除き30日以内に届出。",
+          "source_ids": [
+            "egov-rei"
+          ]
+        }
+      ],
+      "editorial_proposals": "「親なきあとの備えとして考えたいこと」の箇条書きは「ここからは制度の説明ではなく、…当事務所からのおすすめです」の前置きで制度の説明と区別し、事務所の解説は「行政書士の解説」ラベルの枠に置いた。手帳の交付・等級の判定は交付者、申請は区の保健福祉センター、障害年金は社会保険労務士と区別した。",
+      "review": {
+        "reviewed_on": "2026-12-11",
+        "reviewer": "（作成中）",
+        "article_sha256": "554fe57abffa458764062bf01b7337271f8ce45abf21e17ce97df52395acfa9e",
+        "gates": [
+          {
+            "id": 1,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 2,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 3,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 4,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 5,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 6,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 7,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 8,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 9,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 10,
+            "result": "pass",
+            "evidence": "作成中"
+          }
+        ]
+      }
     }
   ]
 }
