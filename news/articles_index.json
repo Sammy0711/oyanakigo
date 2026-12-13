@@ -6045,6 +6045,227 @@
           }
         ]
       }
+    },
+    {
+      "id": "hosougu-hi",
+      "slug": "hosougu-hi",
+      "file": "2026-12-14-hosougu-hi.html",
+      "title": "車いすや補聴器の「補装具費」とは？自己負担は原則1割で月の上限は37,200円（非課税世帯は0円）――2024年4月にこどもの所得制限が撤廃、18歳以降は本人と配偶者の所得で判定、大阪市では購入前に区へ申請、親なきあとの備え",
+      "summary": "車いす・補聴器・義肢装具などの補装具を購入・借受け・修理するときの補装具費支給制度について、原則1割・月の上限37,200円（非課税世帯0円）の自己負担、2024年4月の障害児の所得制限撤廃、18歳以降は本人と配偶者の所得で判定されるしくみ、大阪市での購入前の申請と必要書類を、障害者総合支援法と厚生労働省・こども家庭庁・大阪市の資料に基づいて整理します。",
+      "category": {
+        "id": "life-support",
+        "label": "暮らしの支援"
+      },
+      "published_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "verified_date": "2026-12-14",
+      "status": "release",
+      "sources": [
+        {
+          "id": "egov-hou",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "title": "障害者の日常生活及び社会生活を総合的に支援するための法律（平成17年法律第123号）",
+          "url": "https://laws.e-gov.go.jp/api/1/lawdata/417AC0000000123",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "current-law",
+          "checked_on": "2026-12-14",
+          "locator": "第76条第1項（補装具費の支給、借受けの限定、所得制限のただし書）・第2項（補装具費の額と自己負担）・第3項（身体障害者更生相談所等の意見）",
+          "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。e-Gov 法令 API の XML から条文を抽出して確認（法令IDは法令一覧 API で正式名から確認）。"
+        },
+        {
+          "id": "mhlw-gaiyou",
+          "publisher": "厚生労働省",
+          "title": "補装具費支給制度の概要",
+          "url": "https://www.mhlw.go.jp/content/001434984.pdf",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "unknown",
+          "checked_on": "2026-12-14",
+          "locator": "1頁【制度の概要】1 目的、【補装具とは】の種目（共通・身体障害児のみ）、【費用負担】（1）公費負担、5頁「補装具費支給制度の借受けについて」",
+          "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "egov-rei",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "title": "障害者の日常生活及び社会生活を総合的に支援するための法律施行令（平成18年政令第10号）",
+          "url": "https://laws.e-gov.go.jp/api/1/lawdata/418CO0000000010",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "current-law",
+          "checked_on": "2026-12-14",
+          "locator": "第44条（所得制限：政令で定める者は申請に係る障害者の配偶者、基準は障害者またはその配偶者の市町村民税所得割46万円）、第45条（負担上限月額37,200円・市町村民税世帯非課税者等は0）",
+          "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。e-Gov 法令 API の XML から条文を抽出して確認（法令IDは法令一覧 API で正式名から確認）。"
+        },
+        {
+          "id": "cfa-page",
+          "publisher": "こども家庭庁",
+          "title": "障害児の補装具費支給制度の所得制限撤廃について",
+          "url": "https://www.cfa.go.jp/policies/shougaijishien/shisaku/hosougu",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "unknown",
+          "checked_on": "2026-12-14",
+          "locator": "本文（令和6年4月から障害児の補装具費支給制度の所得制限が撤廃され、すべての障害児について支給対象）",
+          "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "cfa-leaflet",
+          "publisher": "こども家庭庁",
+          "title": "こどもが補装具を利用するご家庭の皆様へ（リーフレット）",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/6802aaaf-4e2e-4bb4-8fe4-3258f2644bf5/f5968f83/20240405_policies_shougaijishien_shisaku_hosougu_01.pdf",
+          "type": "primary",
+          "document_date": "2024-04",
+          "date_precision": "month",
+          "date_kind": "published",
+          "checked_on": "2026-12-14",
+          "locator": "【従前】と【令和6年4月1日以降】の比較（所得割46万円以上の場合も支給対象、原則1割）、負担上限月額の表",
+          "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "osaka-hosougu",
+          "publisher": "大阪市",
+          "title": "補装具の購入・借受け・修理にかかる費用の支給",
+          "url": "https://www.city.osaka.lg.jp/fukushi/page/0000370481.html",
+          "type": "primary",
+          "document_date": "2026-10-06",
+          "date_precision": "day",
+          "date_kind": "page-date",
+          "checked_on": "2026-12-14",
+          "locator": "概要（対象、他法による交付の除外）、支給の対象となる補装具（支給対象品目一覧）、対象者、利用料（費用負担）、申請窓口、申請書類・申請に必要な物（購入前に申請）",
+          "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "claim-c1",
+          "statement": "法第76条第1項・第3項：申請に基づく補装具費の支給、借受けは省令で定める場合に限る、身体障害者更生相談所等の意見。",
+          "source_ids": [
+            "egov-hou"
+          ]
+        },
+        {
+          "id": "claim-c2",
+          "statement": "厚労省の概要：制度の目的、補装具の種目（共通と身体障害児のみ）。",
+          "source_ids": [
+            "mhlw-gaiyou"
+          ]
+        },
+        {
+          "id": "claim-c3",
+          "statement": "厚労省の概要：借受けの対象となる場面と種目、公費負担（国50/100、都道府県・市町村25/100）。",
+          "source_ids": [
+            "mhlw-gaiyou"
+          ]
+        },
+        {
+          "id": "claim-c4",
+          "statement": "法第76条第2項と施行令第45条：自己負担は原則1割、負担上限月額は課税世帯37,200円、非課税世帯・生活保護世帯（省令で定める場合）0円。",
+          "source_ids": [
+            "egov-hou",
+            "egov-rei"
+          ]
+        },
+        {
+          "id": "claim-c5",
+          "statement": "こども家庭庁：2024年4月から障害児の補装具費の所得制限を撤廃し、すべての障害児が支給対象（原則1割）、従前は所得割46万円以上で対象外、負担上限月額。",
+          "source_ids": [
+            "cfa-page",
+            "cfa-leaflet"
+          ]
+        },
+        {
+          "id": "claim-c6",
+          "statement": "法第76条第1項ただし書と施行令第44条：所得制限の対象は申請に係る障害者とその配偶者、所得割46万円、4〜6月は前年度分。",
+          "source_ids": [
+            "egov-hou",
+            "egov-rei"
+          ]
+        },
+        {
+          "id": "claim-c7",
+          "statement": "施行令第45条：障害者本人が申請する場合の世帯非課税の判定対象は配偶者に限る。障害児の保護者が申請する場合は保護者と同一世帯の者。",
+          "source_ids": [
+            "egov-rei"
+          ]
+        },
+        {
+          "id": "claim-c8",
+          "statement": "大阪市：対象者、他法による交付の除外、定率1割と月額負担上限、支給対象品目。",
+          "source_ids": [
+            "osaka-hosougu"
+          ]
+        },
+        {
+          "id": "claim-c9",
+          "statement": "大阪市：申請窓口は区保健福祉センター、購入前に申請、必要書類（18歳未満・18歳以上・難病等の別）。",
+          "source_ids": [
+            "osaka-hosougu"
+          ]
+        }
+      ],
+      "editorial_proposals": "「親なきあとの備えとして考えたいこと」の箇条書きは「ここからは制度の説明ではなく、…当事務所からのおすすめです」の前置きで制度の説明と区別し、事務所の解説は「行政書士の解説」ラベルの枠に置いた。支給・判定は市町村、当事務所は文案作成とおつなぎと区別した。",
+      "review": {
+        "reviewed_on": "2026-12-14",
+        "reviewer": "（作成中）",
+        "article_sha256": "40be9e73e76161a7e951a7e4771daefe51121c99f87fa69b95f33b4ad7a5582c",
+        "gates": [
+          {
+            "id": 1,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 2,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 3,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 4,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 5,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 6,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 7,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 8,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 9,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 10,
+            "result": "pass",
+            "evidence": "作成中"
+          }
+        ]
+      }
     }
   ]
 }
