@@ -6071,7 +6071,7 @@
           "date_precision": "unknown",
           "date_kind": "current-law",
           "checked_on": "2026-12-14",
-          "locator": "第76条第1項（補装具費の支給、借受けの限定、所得制限のただし書）・第2項（補装具費の額と自己負担）・第3項（身体障害者更生相談所等の意見）",
+          "locator": "第4条第1項・第2項（障害者・障害児の定義）、第76条第1項（補装具費の支給、借受けの限定、所得制限のただし書）・第2項（補装具費の額と自己負担）・第3項（身体障害者更生相談所等の意見）",
           "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。e-Gov 法令 API の XML から条文を抽出して確認（法令IDは法令一覧 API で正式名から確認）。"
         },
         {
@@ -6084,7 +6084,20 @@
           "date_precision": "unknown",
           "date_kind": "unknown",
           "checked_on": "2026-12-14",
-          "locator": "1頁【制度の概要】1 目的、【補装具とは】の種目（共通・身体障害児のみ）、【費用負担】（1）公費負担、5頁「補装具費支給制度の借受けについて」",
+          "locator": "1頁【制度の概要】1 目的、【費用負担】（1）公費負担",
+          "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "osaka-hosougu",
+          "publisher": "大阪市",
+          "title": "補装具の購入・借受け・修理にかかる費用の支給",
+          "url": "https://www.city.osaka.lg.jp/fukushi/page/0000370481.html",
+          "type": "primary",
+          "document_date": "2026-10-06",
+          "date_precision": "day",
+          "date_kind": "page-date",
+          "checked_on": "2026-12-14",
+          "locator": "概要（対象、他法による交付の除外）、支給の対象となる補装具（支給対象品目一覧、借受けの対象）、対象者、利用料（費用負担）、申請窓口、申請書類・申請に必要な物（購入前に申請）",
           "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
         },
         {
@@ -6127,17 +6140,30 @@
           "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
         },
         {
-          "id": "osaka-hosougu",
-          "publisher": "大阪市",
-          "title": "補装具の購入・借受け・修理にかかる費用の支給",
-          "url": "https://www.city.osaka.lg.jp/fukushi/page/0000370481.html",
+          "id": "egov-jifuku",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "title": "児童福祉法（昭和22年法律第164号）",
+          "url": "https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000164",
           "type": "primary",
-          "document_date": "2026-10-06",
-          "date_precision": "day",
-          "date_kind": "page-date",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "current-law",
           "checked_on": "2026-12-14",
-          "locator": "概要（対象、他法による交付の除外）、支給の対象となる補装具（支給対象品目一覧）、対象者、利用料（費用負担）、申請窓口、申請書類・申請に必要な物（購入前に申請）",
-          "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+          "locator": "第4条第1項（児童は満18歳に満たない者）・第2項（障害児の定義）",
+          "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。e-Gov 法令 API の XML から条文を抽出して確認（法令IDは法令一覧 API で正式名から確認）。"
+        },
+        {
+          "id": "egov-shintai",
+          "publisher": "e-Gov 法令検索（デジタル庁）",
+          "title": "身体障害者福祉法（昭和24年法律第283号）",
+          "url": "https://laws.e-gov.go.jp/api/1/lawdata/324AC1000000283",
+          "type": "primary",
+          "document_date": null,
+          "date_precision": "unknown",
+          "date_kind": "current-law",
+          "checked_on": "2026-12-14",
+          "locator": "第4条（身体障害者は別表に掲げる身体上の障害がある18歳以上の者で身体障害者手帳の交付を受けたもの）",
+          "verification": "2026年12月14日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。e-Gov 法令 API の XML から条文を抽出して確認（法令IDは法令一覧 API で正式名から確認）。"
         }
       ],
       "claims": [
@@ -6150,16 +6176,16 @@
         },
         {
           "id": "claim-c2",
-          "statement": "厚労省の概要：制度の目的、補装具の種目（共通と身体障害児のみ）。",
+          "statement": "厚労省の概要：制度の目的、公費負担（国50/100、都道府県・市町村25/100）。",
           "source_ids": [
             "mhlw-gaiyou"
           ]
         },
         {
           "id": "claim-c3",
-          "statement": "厚労省の概要：借受けの対象となる場面と種目、公費負担（国50/100、都道府県・市町村25/100）。",
+          "statement": "大阪市：借受けの対象は完成用部品・重度障がい者用意思伝達装置・歩行器・車載用姿勢保持装置に限る。",
           "source_ids": [
-            "mhlw-gaiyou"
+            "osaka-hosougu"
           ]
         },
         {
@@ -6180,7 +6206,7 @@
         },
         {
           "id": "claim-c6",
-          "statement": "法第76条第1項ただし書と施行令第44条：所得制限の対象は申請に係る障害者とその配偶者、所得割46万円、4〜6月は前年度分。",
+          "statement": "法第76条第1項ただし書と施行令第44条：所得制限の対象は申請に係る障害者とその配偶者、所得割46万円（以上で不支給）、4〜6月は前年度分。",
           "source_ids": [
             "egov-hou",
             "egov-rei"
@@ -6206,13 +6232,22 @@
           "source_ids": [
             "osaka-hosougu"
           ]
+        },
+        {
+          "id": "claim-c10",
+          "statement": "法第4条：障害者は18歳以上（身体障害者福祉法第4条の身体障害者は18歳以上）、障害児は児童福祉法第4条第2項の障害児（満18歳未満の児童）。18歳以降は障害者本人の申請。",
+          "source_ids": [
+            "egov-hou",
+            "egov-jifuku",
+            "egov-shintai"
+          ]
         }
       ],
       "editorial_proposals": "「親なきあとの備えとして考えたいこと」の箇条書きは「ここからは制度の説明ではなく、…当事務所からのおすすめです」の前置きで制度の説明と区別し、事務所の解説は「行政書士の解説」ラベルの枠に置いた。支給・判定は市町村、当事務所は文案作成とおつなぎと区別した。",
       "review": {
         "reviewed_on": "2026-12-14",
         "reviewer": "（作成中）",
-        "article_sha256": "40be9e73e76161a7e951a7e4771daefe51121c99f87fa69b95f33b4ad7a5582c",
+        "article_sha256": "75337270774d924be0f4eabe12637cb6bd9502ed3ac03d593ba859c1c71548df",
         "gates": [
           {
             "id": 1,
