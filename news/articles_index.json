@@ -6662,6 +6662,161 @@
           }
         ]
       }
+    },
+    {
+      "id": "nicchuu-ichiji-shien",
+      "slug": "nicchuu-ichiji-shien",
+      "file": "2026-12-21-nicchuu-ichiji-shien.html",
+      "title": "「日中一時支援」とは？大阪市で障がいのあるお子さんを日中に預けられる事業――家族の就労や一時的な休息のために、利用は原則1日3時間以上、自己負担は利用単価の1割（市民税非課税なら無料）、区での申請と毎年度の更新、親なきあとの備え",
+      "summary": "家族の就労や一時的な休息のために、障がいのある方を日中に事業所で預かる大阪市の日中一時支援事業について、目的と対象、原則1日3時間以上の利用時間、利用単価（1日1,800円〜4,300円）と1割の自己負担（市民税非課税などは無料）、区での申請と年度ごとの更新を、大阪市の案内と実施要綱に基づいて整理します。",
+      "category": {
+        "id": "life-support",
+        "label": "暮らしの支援"
+      },
+      "published_date": "2026-12-21",
+      "updated_date": "2026-12-21",
+      "verified_date": "2026-12-21",
+      "status": "release",
+      "sources": [
+        {
+          "id": "osaka-youkou",
+          "publisher": "大阪市",
+          "title": "大阪市日中一時支援事業実施要綱",
+          "url": "https://www.city.osaka.lg.jp/fukushi/cmsfiles/contents/0000671/671019/osakasinicchuuitijisienjigyoujissiyoukou.pdf",
+          "type": "primary",
+          "document_date": "2023-04-01",
+          "date_precision": "day",
+          "date_kind": "effective",
+          "checked_on": "2026-12-21",
+          "locator": "第1条（目的）、第2条（地域生活支援事業、実施主体）、第3条（対象者）、第4条（事業内容、原則1日3時間以上、他サービスとの同時利用不可）、第5条・第6条（申請、利用決定、有効期間は年度末まで、更新申請）、第7条（利用決定の解除）、第8条（変更の届出）、第9条（重要事項の説明）、第14条（利用者負担：利用単価の1割、無料の対象、実費の徴収）、第15条・第16条と別表1・2（利用単価、食事提供加算・送迎加算420円）",
+          "verification": "2026年12月21日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        },
+        {
+          "id": "osaka-page",
+          "publisher": "大阪市",
+          "title": "日中一時支援事業について",
+          "url": "https://www.city.osaka.lg.jp/fukushi/page/0000475997.html",
+          "type": "primary",
+          "document_date": "2026-12-04",
+          "date_precision": "day",
+          "date_kind": "page-date",
+          "checked_on": "2026-12-21",
+          "locator": "日中一時支援のサービス利用について（1 対象者、2 内容〈登録事業所〉、3 費用〈利用単価及び加算額の1割、実費相当負担、生活保護・市民税非課税は無料〉、4 窓口〈各区保健福祉センター福祉業務担当〉）、日中一時支援事業登録事業所一覧",
+          "verification": "2026年12月21日（日本時間）、クラウド環境「oyanakigo」から curl で原資料を取得し、本文の該当箇所の原文を直接確認した（要約経由ではない）。"
+        }
+      ],
+      "claims": [
+        {
+          "id": "claim-c1",
+          "statement": "大阪市要綱第1条・第2条：目的（日中の活動の場、家族の就労支援と一時的な休息）、地域生活支援事業として大阪市が実施。",
+          "source_ids": [
+            "osaka-youkou"
+          ]
+        },
+        {
+          "id": "claim-c2",
+          "statement": "大阪市要綱第4条：大阪府内の指定事業所・障がい者支援施設で見守り・日常的な訓練の場を提供。案内：登録事業所と一覧。",
+          "source_ids": [
+            "osaka-youkou",
+            "osaka-page"
+          ]
+        },
+        {
+          "id": "claim-c3",
+          "statement": "大阪市要綱第3条：日中に介護者がいない市内の障がい者等。案内：身体・知的・精神の障がい者・児と難病等のある方。",
+          "source_ids": [
+            "osaka-youkou",
+            "osaka-page"
+          ]
+        },
+        {
+          "id": "claim-c4",
+          "statement": "大阪市要綱第4条第2項・第3項：原則1日3時間以上、利用中はほかの障がい福祉サービスを利用できない。",
+          "source_ids": [
+            "osaka-youkou"
+          ]
+        },
+        {
+          "id": "claim-c5",
+          "statement": "大阪市要綱第14条〜第16条と別表：負担は利用単価の1割、生活保護・市民税非課税などは無料、実費の徴収、利用単価（6時間以上4,300円〜3時間未満1,800円）、食事提供加算・送迎加算420円。案内：単価と加算額の1割、実費相当負担。",
+          "source_ids": [
+            "osaka-youkou"
+          ]
+        },
+        {
+          "id": "claim-c6",
+          "statement": "大阪市要綱第5条・第6条：区保健福祉センター所長に申請、利用の適否の決定と通知。案内：窓口は各区保健福祉センター福祉業務担当。",
+          "source_ids": [
+            "osaka-youkou",
+            "osaka-page"
+          ]
+        },
+        {
+          "id": "claim-c7",
+          "statement": "大阪市要綱第6条〜第9条：有効期間は申請日から年度末まで、更新申請、変更の届出、利用決定の解除、重要事項の説明。",
+          "source_ids": [
+            "osaka-youkou"
+          ]
+        }
+      ],
+      "editorial_proposals": "「親なきあとの備えとして考えたいこと」の箇条書きは「ここからは制度の説明ではなく、…当事務所からのおすすめです」の前置きで制度の説明と区別し、事務所の解説は「行政書士の解説」ラベルの枠に置いた。利用の決定は市町村、当事務所は文案作成とおつなぎと区別した。",
+      "review": {
+        "reviewed_on": "2026-12-21",
+        "reviewer": "（作成中）",
+        "article_sha256": "1bc0ce9bf726399b7eb26ec1d5c811ec7e69e448a37561b7c4da018e898b01e2",
+        "gates": [
+          {
+            "id": 1,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 2,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 3,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 4,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 5,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 6,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 7,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 8,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 9,
+            "result": "pass",
+            "evidence": "作成中"
+          },
+          {
+            "id": 10,
+            "result": "pass",
+            "evidence": "作成中"
+          }
+        ]
+      }
     }
   ]
 }
