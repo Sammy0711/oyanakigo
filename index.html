@@ -42,7 +42,11 @@ section .lead{text-align:center;color:var(--soft);margin-bottom:34px;}
 .contact a{color:var(--green-d);font-weight:700;text-decoration:none;}
 .qr{margin:22px auto 0;}
 .qr img{width:170px;height:170px;border:1px solid var(--line);border-radius:10px;}
-.qr-link{display:inline-block;margin-top:10px;font-size:.9rem;}
+.contact .line-btn{display:inline-block;margin-top:20px;background:var(--green);color:#fff;padding:14px 32px;border-radius:40px;}
+.contact .line-btn:hover{background:var(--green-d);}
+.line-points{list-style:none;margin:18px auto 0;font-size:.95rem;color:var(--soft);}
+.qr-cap{margin-top:8px;font-size:.85rem;color:var(--soft);}
+.line-note{margin-top:18px;padding:12px 16px;background:#f3efe7;border-radius:10px;font-size:.85rem;color:var(--soft);text-align:left;}
 a.card{text-decoration:none;color:inherit;display:block;transition:box-shadow .15s;}
 a.card:hover{box-shadow:0 4px 14px rgba(0,0,0,.07);}
 .list li a{text-decoration:none;color:inherit;display:block;}
@@ -168,11 +172,17 @@ footer .wrap{text-align:center;}
     <p class="lead">下記のいずれの方法でも承ります。お気軽にどうぞ。</p>
     <div class="box">
       <p>メール：<a href="mailto:info@oyanakigo.com">info@oyanakigo.com</a></p>
+      <a class="line-btn" href="https://lin.ee/WDgzRKl" target="_blank" rel="noopener">LINEで友だち追加して相談する</a>
+      <ul class="line-points">
+        <li>トークから、ご相談の希望をそのまま送れます</li>
+        <li>親なきあとに関する制度のお知らせを受け取れます</li>
+      </ul>
       <div class="qr">
-        <img src="line-qr.png" alt="LINE友だち追加QRコード">
-        <div><a class="qr-link" href="#">LINEで友だち追加してご相談</a></div> <!-- ←★LINE_URL -->
+        <a href="https://lin.ee/WDgzRKl" target="_blank" rel="noopener"><img src="line-qr.png" alt="まゆハ行政書士事務所の公式LINEの友だち追加QRコード" width="170" height="170"></a>
+        <p class="qr-cap">パソコンでご覧の方は、スマートフォンのカメラで読み取ってください</p>
       </div>
-      <p style="margin-top:18px;font-size:.9rem;color:var(--soft);">〒530-0047 大阪市北区西天満5-9-10 古河梅ヶ枝ビル306</p>
+      <p class="line-note">マイナンバー、口座番号、暗証番号、手帳や診断書の画像は、LINEで送らないでください。必要なときは、お預かりの方法を個別にご案内します。</p>
+      <p style="margin-top:18px;font-size:.9rem;color:var(--soft);">〒530-0047 大阪市北区西天満5-9-10 古河梅ヶ枝ビル303</p>
     </div>
   </div>
 </section>
